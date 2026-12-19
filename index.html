@@ -1,46 +1,87 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>اختيارات واجهة Beghdadi</title>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صور واجهة Beghdadi — 1 · 2 · 3</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#eef4fb;color:#102a4c}
-header{padding:22px 18px 8px;text-align:center}header h1{margin:0;font-size:24px}header p{color:#55708f;margin:8px 0}
-.grid{display:grid;gap:26px;padding:16px;max-width:1280px;margin:auto}
-@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
-.pick{background:#fff;border:3px solid transparent;border-radius:28px;padding:14px;cursor:pointer;box-shadow:0 12px 35px rgba(16,60,110,.12)}
-.pick.sel{border-color:#0b63ce}.pick h2{margin:2px 4px 12px;font-size:19px}.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#0b63ce;color:#fff;margin-left:8px}
-.phone{max-width:390px;margin:auto;border-radius:34px;overflow:hidden;border:1px solid #c9d9ec;min-height:640px;position:relative;background:#fff}
-.btns{display:flex;gap:10px}.btn{flex:1;text-align:center;padding:14px 8px;border-radius:999px;font-weight:800;text-decoration:none}
-.book{background:#0b63ce;color:#fff}.call{border:2px solid #0b63ce;color:#0b63ce;background:#fff}
-.meta{font-size:14px;line-height:1.7;color:#47627f}.addr{font-size:13px;line-height:1.7;color:#5b748f}
-.logo{border-radius:50%;object-fit:cover;background:#fff}.clinic{width:100%;object-fit:cover;display:block}
-h3{margin:0;line-height:1.15}.kicker{letter-spacing:2px;font-size:11px;font-weight:800;color:#0b7ea8}
-/*1*/
-.o1{padding:26px 22px}.o1 .top{display:flex;align-items:center;gap:12px}.o1 .logo{width:54px;height:54px}.o1 h3{font-size:38px;margin:26px 0 10px}.o1 .clinic{height:230px;border-radius:24px;margin:20px 0}.o1 .btns{margin-top:18px}
-/*2*/
-.o2{background:linear-gradient(160deg,#06264d,#0b4f8a);color:#fff;padding:26px 22px}.o2 .top{display:flex;justify-content:space-between;align-items:center}.o2 .logo{width:52px;height:52px;border:2px solid #9fd8ef}.o2 h3{font-size:36px;margin:24px 0 10px}.o2 .meta,.o2 .addr{color:#cfe6f7}.o2 .clinic{height:300px;border-radius:180px 180px 24px 24px;margin:20px 0}.o2 .call{background:transparent;color:#fff;border-color:#fff}
-/*3*/
-.o3{background:url('photos/clinic.jpg') center/cover;min-height:640px;padding:22px}.o3 .glass{margin-top:150px;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:28px;padding:22px;box-shadow:0 18px 45px rgba(0,40,80,.25)}.o3 .logo{width:58px;height:58px}.o3 h3{font-size:31px;margin:12px 0}.o3 .btns{margin-top:16px}
-/*4*/
-.o4{padding:24px 20px 20px}.o4 .logo{width:56px;height:56px}.o4 h3{font-size:34px;margin:16px 0 8px}.badges{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.badge{background:#e7f2ff;color:#0b4f8a;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:700}.o4 .clinic{height:260px;border-radius:28px}.o4 .btns{margin-top:16px}
-/*5*/
-.o5{padding:34px 26px;text-align:center}.o5 .logo{width:92px;height:92px;border:1px solid #d7e6f5}.o5 .line{width:54px;height:3px;background:#0b7ea8;margin:22px auto;border-radius:9px}.o5 h3{font-size:32px;font-weight:650}.o5 .clinic{height:190px;border-radius:18px;margin:22px 0}.o5 .btns{margin-top:16px}
-/*6*/
-.o6{background:#f4f8fd;padding:22px}.o6 .card{background:#fff;border-radius:28px;padding:20px;box-shadow:0 16px 40px rgba(16,60,110,.14)}.o6 .row{display:flex;gap:14px;align-items:center}.o6 .logo{width:64px;height:64px}.o6 h3{font-size:27px}.o6 .side{display:flex;gap:14px;margin:18px 0}.o6 .clinic{width:42%;height:170px;border-radius:20px}.o6 .info{flex:1}.o6 .btn{display:block;margin-top:10px;padding:16px}.o6 .call{background:#e7f2ff;border:0}
-footer{position:sticky;bottom:0;background:#102a4c;color:#fff;text-align:center;padding:15px;font-weight:800}
-@media(max-width:380px){.grid{padding:10px}.pick{padding:10px}.o1 h3,.o2 h3,.o4 h3{font-size:31px}}
-</style></head><body>
-<header><h1>اختر واجهة Beghdadi</h1><p>انقر أي اختيار، ومبعد قولّي الرقم برك.</p></header>
-<main class="grid" id="grid"></main><footer id="chosen">مازال ما خيرتش</footer>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#e9f1f9;color:#102a4c}
+header{padding:24px 18px 6px;text-align:center}
+header h1{margin:0;font-size:24px}
+header p{color:#55708f;margin:8px 0 0;font-size:15px}
+.grid{display:grid;gap:28px;padding:18px 14px 26px;max-width:1320px;margin:auto}
+@media(min-width:1100px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.pick{min-width:0;background:#fff;border:3px solid transparent;border-radius:30px;padding:14px;cursor:pointer;box-shadow:0 14px 38px rgba(16,60,110,.13)}
+.pick.sel{border-color:#0b63ce}
+.pick h2{margin:2px 4px 14px;font-size:19px;display:flex;align-items:center;gap:10px}
+.num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#0b63ce;color:#fff;font-size:18px;flex:none}
+.phone{max-width:390px;margin:auto;background:#fff;border:1px solid #c9d9ec;border-radius:36px;overflow:hidden;box-shadow:0 10px 30px rgba(16,60,110,.10)}
+/* نفس التخطيط المتوازن في الثلاثة */
+.hero{padding:20px 20px 24px}
+.top{display:flex;align-items:center;gap:12px}
+.logo{width:54px;height:54px;border-radius:50%;object-fit:cover;background:#fff;border:1px solid #d7e6f5;flex:none}
+.name{flex:1;min-width:0}
+.name b{font-size:17px;display:block;line-height:1.2;white-space:nowrap}
+.kicker{letter-spacing:2.5px;font-size:11px;font-weight:800;color:#0b7ea8;margin-top:3px;white-space:nowrap}
+.lang{border:2px solid #0b63ce;color:#0b63ce;background:#fff;border-radius:999px;padding:9px 18px;font-weight:800;font-size:15px;flex:none}
+.hours{text-align:center;color:#0b4f8a;font-weight:800;font-size:16px;margin:20px 0 6px}
+.addr{text-align:center;color:#5b748f;font-size:14.5px;line-height:1.65;margin:0 6px}
+.photo{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:26px;margin:18px 0 20px;background:#dbe9f6}
+.btns{display:flex;gap:12px}
+.btn{flex:1;text-align:center;padding:16px 8px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none}
+.book{background:#0b63ce;color:#fff}
+.call{border:2px solid #0b63ce;color:#0b63ce;background:#fff}
+footer{position:sticky;bottom:0;background:#102a4c;color:#fff;text-align:center;padding:16px;font-weight:800;font-size:16px}
+@media(max-width:380px){
+  .grid{padding:12px 8px 22px}
+  .pick{padding:10px}
+  .hero{padding:16px 14px 20px}
+  .top{gap:9px}
+  .logo{width:46px;height:46px}
+  .name b{font-size:15px}
+  .kicker{font-size:10px;letter-spacing:2px}
+  .lang{padding:7px 12px;font-size:13px}
+  .hours{font-size:15px}
+  .addr{font-size:13.5px}
+  .btn{font-size:16px;padding:15px 6px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>صورة الواجهة — خيّر 1 ولا 2 ولا 3</h1>
+  <p>نفس الواجهة المتوازنة في الثلاثة، غير الصورة تتبدل. انقر اختيارك ومبعد قولّي الرقم برك.</p>
+</header>
+<main class="grid" id="grid"></main>
+<footer id="chosen">مازال ما خيرتش</footer>
 <script>
-const A='Rue Ali Bouhadja n°13, 1er étage, Birtouta — au-dessus de Gym FORME EXPRESS Gold Fit';
-const T='Tous les jours · 08:00 → 00:00';
-const btns='<div class="btns"><a class="btn book" href="#rdv">احجز موعدك</a><a class="btn call" href="tel:0794114381">اتصل</a></div>';
 const opts=[
-['تحريري نظيف',`<div class="phone o1"><div class="top"><img class="logo" src="logo.jpg"><div><b>Beghdadi Dental Clinic</b><div class="kicker">BIRTOUTA · ALGER</div></div></div><h3>ابتسامتك في أيدٍ أمينة في بئر توتة</h3><div class="meta">${T}</div><img class="clinic" src="photos/clinic.jpg"><div class="addr">${A}</div>${btns}</div>`],
-['داكن فاخر',`<div class="phone o2"><div class="top"><div><div class="kicker">BIRTOUTA · ALGER</div><b>Beghdadi Dental Clinic</b></div><img class="logo" src="logo.jpg"></div><h3>ابتسامتك في أيدٍ أمينة في بئر توتة</h3><div class="meta">${T}</div><img class="clinic" src="photos/clinic.jpg"><div class="addr">${A}</div>${btns}</div>`],
-['زجاجي فاتح',`<div class="phone o3"><div class="glass"><img class="logo" src="logo.jpg"><div class="kicker">BIRTOUTA · ALGER</div><h3>Beghdadi Dental Clinic</h3><div class="meta">ابتسامتك في أيدٍ أمينة في بئر توتة<br>${T}</div><div class="addr">${A}</div>${btns}</div></div>`],
-['مقسوم بشارات',`<div class="phone o4"><img class="logo" src="logo.jpg"><div class="kicker">BIRTOUTA · ALGER</div><h3>Beghdadi Dental Clinic</h3><div class="meta">ابتسامتك في أيدٍ أمينة في بئر توتة</div><div class="badges"><span class="badge">${T}</span><span class="badge">بئر توتة · الجزائر</span></div><img class="clinic" src="photos/clinic.jpg"><div class="addr" style="margin-top:12px">${A}</div>${btns}</div>`],
-['مينيمال طبي',`<div class="phone o5"><img class="logo" src="logo.jpg"><div class="line"></div><div class="kicker">BIRTOUTA · ALGER</div><h3>Beghdadi Dental Clinic</h3><div class="meta">ابتسامتك في أيدٍ أمينة في بئر توتة<br>${T}</div><img class="clinic" src="photos/clinic.jpg"><div class="addr">${A}</div>${btns}</div>`],
-['بطاقة موعد',`<div class="phone o6"><div class="card"><div class="row"><img class="logo" src="logo.jpg"><div><div class="kicker">BIRTOUTA · ALGER</div><h3>Beghdadi Dental Clinic</h3></div></div><div class="side"><img class="clinic" src="photos/clinic.jpg"><div class="info"><div class="meta"><b>ابتسامتك في أيدٍ أمينة في بئر توتة</b><br>${T}</div><div class="addr">${A}</div></div></div><a class="btn book" href="#rdv">احجز موعدك</a><a class="btn call" href="tel:0794114381">اتصل بالعيادة</a></div></div>`]
+  ['عيادة عصرية نظيفة','hero1.webp','عيادة أسنان عصرية'],
+  ['ابتسامة بيضاء','hero2.webp','ابتسامة بيضاء'],
+  ['سن ثلاثي الأبعاد أزرق','hero3.webp','سن ثلاثي الأبعاد']
 ];
-grid.innerHTML=opts.map((o,i)=>`<section class="pick" data-n="${i+1}"><h2><span class="num">${i+1}</span>${o[0]}</h2>${o[1]}</section>`).join('');
-document.querySelectorAll('.pick').forEach(p=>p.onclick=e=>{if(e.target.closest('a'))return;document.querySelectorAll('.pick').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');chosen.textContent='خيرت الاختيار '+p.dataset.n+' — قولّي الرقم برك';});
-</script></body></html>
+const tpl=(img,alt)=>`
+<div class="phone"><div class="hero">
+  <div class="top">
+    <img class="logo" src="logo.jpg" alt="Beghdadi Dental Clinic">
+    <div class="name"><b dir="ltr">Beghdadi Dental Clinic</b><div class="kicker" dir="ltr">BIRTOUTA · ALGER</div></div>
+    <span class="lang">العربية</span>
+  </div>
+  <div class="hours" dir="ltr">Tous les jours · 08:00 → 00:00</div>
+  <p class="addr" dir="ltr">Rue Ali Bouhadja n°13, 1er étage, Birtouta – au-dessus de Gym FORME EXPRESS Gold Fit</p>
+  <img class="photo" src="${img}" alt="${alt}">
+  <div class="btns"><a class="btn book" href="#rdv">احجز موعدك</a><a class="btn call" href="tel:0794114381">اتصل</a></div>
+</div></div>`;
+document.getElementById('grid').innerHTML=opts.map((o,i)=>
+  `<section class="pick" data-n="${i+1}"><h2><span class="num">${i+1}</span>${o[0]}</h2>${tpl(o[1],o[2])}</section>`
+).join('');
+document.querySelectorAll('.pick').forEach(p=>p.addEventListener('click',e=>{
+  if(e.target.closest('a'))return;
+  document.querySelectorAll('.pick').forEach(x=>x.classList.remove('sel'));
+  p.classList.add('sel');
+  document.getElementById('chosen').textContent='خيرت الصورة '+p.dataset.n+' — قولّي الرقم برك';
+}));
+</script>
+</body>
+</html>
